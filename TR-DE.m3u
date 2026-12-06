@@ -197,7 +197,8 @@ https://i41.ozelip.com:3269/hybrid/play.m3u8
 
 #EXTINF:-1 tvg-id="SDMSinema.tr" tvg-logo="https://e7.pngegg.com/pngimages/879/420/png-clipart-film-video-production-television-graphy-cine-miscellaneous-label-thumbnail.png" group-title="SiNEMA",SDM Sinema
 https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="CinePride.us@SD",CinePride group-title="SiNEMA",Cinema Pride
+
+#EXTINF:-1 tvg-id="CinePride US", group-title="SiNEMA",Cinema Pride
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2223#EXTINF:0 genre='Cinéma',Tears of Steel (film libre - 1080p)
 
 #EXTINF:-1 tvg-id="Tears Of Steel 1080p" group-title="SiNEMA",Tears of Steal
@@ -250,37 +251,37 @@ https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master
 #EXTINF:-1 tvg-name="DAS ERSTE" logo="https://i.ibb.co/GcZR4DM/daserste.png" group-title="DEUTSCH",DAS ERSTE 
 https://derste247liveint.akamaized.net/hls/live/662735/daserste_int/master.m3u8
 
-#EXTINF:-1 tvg-name="Das ERSTE INT" logo="https://i.ibb.co/GcZR4DM/daserste.png",group-title="DEUTSCH",DAS ERSTE INTL
+#EXTINF:-1 tvg-name="Das ERSTE INT" logo="https://i.ibb.co/GcZR4DM/daserste.png" group-title="DEUTSCH",DAS ERSTE INTL
 https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8
 
-#EXTINF:-1 tvg-name="DAS ERSTE DE" logo="https://i.ibb.co/GcZR4DM/daserste.png",group-title="DEUTSCH",DAS ERSTE DE
+#EXTINF:-1 tvg-name="DAS ERSTE DE" logo="https://i.ibb.co/GcZR4DM/daserste.png" group-title="DEUTSCH",DAS ERSTE DE
 https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8
 
-#EXTINF:-1 tvg-name="RTL DE" logo="https://i.ibb.co/Msmh0pG/rtlde.png",group-title="DEUTSCH",RTL DE
+#EXTINF:-1 tvg-name="RTL DE" logo="https://i.ibb.co/Msmh0pG/rtlde.png" group-title="DEUTSCH",RTL DE
 https://ma.anixa.tv/clips/stream/rtl/index.m3u8
 
-#EXTINF:-1 tvg-name=ARD ALPHA" logo="https://i.ibb.co/cc4J7ZB/Alphaard.png",group-title="DEUTSCH",ALPHA ARD
+#EXTINF:-1 tvg-name=ARD ALPHA" logo="https://i.ibb.co/cc4J7ZB/Alphaard.png" group-title="DEUTSCH",ALPHA ARD
 https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
 
-#EXTINF:-1 tvg-name="BR DE" logo="https://i.ibb.co/jkNhhLn/brfde.png",group-title="DEUTSCH",BR DE
+#EXTINF:-1 tvg-name="BR DE" logo="https://i.ibb.co/jkNhhLn/brfde.png" group-title="DEUTSCH",BR DE
 https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8
 
-#EXTINF:-1 tvg-name="HR DE" logo="https://i.ibb.co/JnYMnfw/hrde.png",group-title="DEUTSCH",HR DE
+#EXTINF:-1 tvg-name="HR DE" logo="https://i.ibb.co/JnYMnfw/hrde.png" group-title="DEUTSCH",HR DE
 https://hrhls.akamaized.net/hls/live/2024525/hrhls/master.m3u8
 
-#EXTINF:-1 tvg-name=SR DE"logo="https://i.ibb.co/5sJk5v2/srde.png",group-title="DEUTSCH",SR DE
+#EXTINF:-1 tvg-name=SR DE"logo="https://i.ibb.co/5sJk5v2/srde.png" group-title="DEUTSCH",SR DE
 https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8
 
-#EXTINF:-1 tvg-name="WDR DE" logo="https://i.ibb.co/4j4PnNL/wdr.png",group-title="DEUTSCH",WDR DE
+#EXTINF:-1 tvg-name="WDR DE" logo="https://i.ibb.co/4j4PnNL/wdr.png" group-title="DEUTSCH",WDR DE
 https://wdrfs247.akamaized.net/hls/live/681509/wdr_msl4_fs247/index.m3u8
 
-#EXTINF:-1 tvg-name=WDR 02" logo="https://i.ibb.co/4j4PnNL/wdr.png",group-title="DEUTSCH",WDR DE
+#EXTINF:-1 tvg-name=WDR 02" logo="https://i.ibb.co/4j4PnNL/wdr.png" group-title="DEUTSCH",WDR DE
 https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8
 
 #EXTINF:-1 tvg-name="Euronews De" group-title="DEUTSCH",Euronews
 https://cdn-euronews.akamaized.net/live/eds/euronews-de/25084/euronews-de.m3u8
 
-#EXTINF:-1 tvg-name="Franken Fernsehen" group-title="DEUTSCH" Franken TV
+#EXTINF:-1 tvg-name="Franken Fernsehen" group-title="DEUTSCH",Franken TV
 https://frankentv.iptv-playoutcenter.de/frankentv/frankentv.stream_1/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Whiplash II" group-title="DEUTSCH",Whiplash 02
@@ -304,39 +305,6 @@ https://amogonetworx-artflix-1-nl.samsung.wurl.tv/playlist.m3u8
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
 #EXTINF:-1 tvg-id="WorldofFreesports.de@SD" tvg-logo="https://i.imgur.com/lta5Mog.png" group-title="Outdoor Sports",World of Freesports (1080p)
 https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
