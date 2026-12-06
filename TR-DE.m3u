@@ -99,6 +99,8 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe45
 https://tv-trt1.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="STAR.TV.HD.tr" tvg-name="Star TV" tvg-logo="https://i.imgur.com/9O3DHRB.png" group-title="ULUSAL",Star TV HD TR
 https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5#all
+#EXTINF:-1 tvg-id="STAR.TV.HD.tr" tvg-name="Star TV" tvg-logo="https://i.imgur.com/9O3DHRB.png" group-title="ULUSAL",Star TV HD TRYedek
+https://dogus.daioncdn.net/startv/startv.m3u8?ce=3&app=1740db13-3ee9-4858-8d2c-b1a9cfaa3718
 
 
 #EXTINF:-1 tvg-name="SHOW TV" tvg-logo="https://i.ibb.co/BrGNZJ4/showtv.png" group-title="ULUSAL",SHOW TV
@@ -106,10 +108,8 @@ https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv.m3u8
 
 #EXTINF:-1 tvg-id="ATVAvrupa.tr@SD" tvg-logo="https://i.tmgrup.com.tr/aav/site/v1/i/atv-avrupa-logo.png" group-title="ALTERNATIV",ATV Avrupa (576p) [Not 24/7]
 https://streamer2.nexgen.bz/ATV/index.m3u8
-#EXTINF:-1 tvg-id="StarTV.tr" tvg-logo="https://i.imgur.com/9O3DHRB.png" group-title="ALTERNATIV",Star TV (720p)
+#EXTINF:-1 tvg-id="StarTV.tr@SD" tvg-logo="https://i.imgur.com/9O3DHRB.png" group-title="ALTERNATIV",Star TV (720p)
 https://dogus.daioncdn.net/startv/startv_720p.m3u8?&sid=8l4w3lst4co5&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3
-#EXTINF:-1 tvg-id="StarTV yedek2" tvg-logo="https://i.imgur.com/9O3DHRB.png" group-title="ALTERNATIV",Star TV yedek2
-https://emmazbvkkf.turknet.ercdn.net/cnifuowzza/startv/startv_720p-1796586950000.ts?
 
 #EXTINF:-1 tvg-id="NaturalTV.tr@SD" tvg-logo="https://i.imgur.com/rfcJ674.png" group-title="BELGESEL",Natural TV (720p) [Not 24/7]
 http://broadcasttr.com:1935/naturaltv/bant1/playlist.m3u8
@@ -268,6 +268,29 @@ https://edge2.taksimbilisim.com/bodrumkenttv/bant1/playlist.m3u8#all
 #EXTINF:-1 tvg-name="BiKanal"group-title="YEREL",Bi Kanal
 https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8#all
 
+#EXTINF:-1 tvg-name="Saban TV" group-title="SiNEMA",Saban TV
+https://stream41.radyotelekom.com.tr/stream/m3u8/a94fc44623d98b825183db41afd87634/a94fc44623d98b825183db41afd87634.m3u8
+
+#EXTINF:-1 tvg-name="Denge Movies" group-title="SiNEMA",Denge Movies
+https://zemmedya.com/free/hls/zem/Sarmedya__s1.m3u8
+
+#EXTINF:-1 tvg-name="Göpsen TV" group-title="SiNEMA",Göpsen TV
+https://canli.gopsentv.com:3604/stream/play.m3u8
+
+#EXTINF:-1 tvg-name="Tabii TV" group-title="SiNEMA",Tabii TV
+https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8
+
+#EXTINF:-1 tvg-name="Cine 1" group-title="SiNEMA",Sine1
+https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3_output_0.m3u8
+
+#EXTINF:-1 tvg-name="Cine 5" group-title="SiNEMA",Sine 5
+https://host.onlineradyotv.net:8081/cine5tv/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-name="TVB" group-title="SiNEMA",TVB
+https://ip44.radyotelekomtv.com:3958/stream/play.m3u8
+
+#EXTINF:-1 tvg-name="Rize Türk" group-title="SiNEMA",Rize Türk
+https://yayin.rizeturk.com:3777/hybrid/play.m3u8
 
 #EXTINF:-1 tvg-name="TV 42" tvg-logo="https://www.tv42.com.tr/logo.png" group-title="YEREL",TV 42
 https://canliyayin.tv42.com.tr/memfs/0c8c4bc7-550a-4239-8e3d-6f4d768391bb.m3u8#all
