@@ -100,7 +100,7 @@ https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showmax/showmax.m3u8#all
 #EXTINF:-1 tvg-name="KANAL 7" logo="https://i.ibb.co/1s3fHfm/k7tr1.png" group-title="ULUSAL",KANAL 7
 https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
 
-#EXTINF:-1 tvg-name="BEYAZ TV" logo="https://i.ibb.co/0tc3PYz/beyaz22b.png" group-title="ULUSAL"BEYAZ TV
+#EXTINF:-1 tvg-name="BEYAZ TV" logo="https://i.ibb.co/0tc3PYz/beyaz22b.png" group-title="ULUSAL",BEYAZ TV
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8
 
 #EXTINF:-1 tvg-name="TRT1 Yedek" logo="https://i.ibb.co/d6c87Km/trt122.png" group-title="ULUSAL",TRT 1 (backup)
