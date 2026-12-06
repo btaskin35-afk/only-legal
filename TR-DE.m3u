@@ -206,42 +206,42 @@ https://media.xiph.org/mango/tears_of_steel_1080p.webm
 #EXTINF:-1 tvg-name="TRT MÜZiK" logo="https://i.ibb.co/d6Zfm2P/trtmuzik21c.png" group-title="MÜZİK",TRT MÜZİK
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
 
-#EXTINF:-1 tvg-name="POWER TÜRK" logo="https://i.ibb.co/B6N9KsN/powerturk22.png",group-title="MÜZİK",POWER TÜRK
+#EXTINF:-1 tvg-name="POWER TÜRK" logo="https://i.ibb.co/B6N9KsN/powerturk22.png" group-title="MÜZİK",POWER TÜRK
 https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8
 
-#EXTINF:-1 tvg-name="NUMBER ONE TÜRK" logo="https://i.ibb.co/wSPFds2/nr1turk.png",group-title="MÜZİK",NUMBER ONE TÜRK
+#EXTINF:-1 tvg-name="NUMBER ONE TÜRK" logo="https://i.ibb.co/wSPFds2/nr1turk.png" group-title="MÜZİK",NUMBER ONE TÜRK
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e187770143.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-name="NUMBER ONEE ASK" logo="https://i.ibb.co/jJWLsCQ/nr1ask.jpg",group-title="MÜZİK",NUMBER ONE TÜRK ASK
+#EXTINF:-1 tvg-name="NUMBER ONEE ASK" logo="https://i.ibb.co/jJWLsCQ/nr1ask.jpg" group-title="MÜZİK",NUMBER ONE TÜRK ASK
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8
 
-#EXTINF:-1 tvg-name="NUMBER ONE TÜRK ASK02"logo="https://i.ibb.co/jJWLsCQ/nr1ask.jpg",group-title="MÜZİK",NUMBER ONE TÜRK ASK02
+#EXTINF:-1 tvg-name="NUMBER ONE TÜRK ASK02"logo="https://i.ibb.co/jJWLsCQ/nr1ask.jpg" group-title="MÜZİK",NUMBER ONE TÜRK ASK02
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e18f9c54e6.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-name="NUMBER ONE TÜRK DAMAR" logo="https://i.ibb.co/824MwJ6/nr1damar.jpg",group-title="MÜZİK",NUMBER ONE TÜRK DAMAR
+#EXTINF:-1 tvg-name="NUMBER ONE TÜRK DAMAR" logo="https://i.ibb.co/824MwJ6/nr1damar.jpg" group-title="MÜZİK",NUMBER ONE TÜRK DAMAR
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8
 
-#EXTINF:-1 tvg-name="NUMBER ONE TÜRK DAMAR 02" logo="https://i.ibb.co/824MwJ6/nr1damar.jpg",group-title="MÜZİK",NUMBER ONE TÜRK DAMAR
+#EXTINF:-1 tvg-name="NUMBER ONE TÜRK DAMAR 02" logo="https://i.ibb.co/824MwJ6/nr1damar.jpg" group-title="MÜZİK",NUMBER ONE TÜRK DAMAR
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e19877b340.smil/playlist.m3u8
 
 
-#EXTINF:-1 tvg-name=""NUMBER ONE TÜRK DANCE02" logo=https://i.ibb.co/LR5v10B/nr1dance.jpg",group-title="MÜZİK",NUMBER ONE TÜRK DANCE
+#EXTINF:-1 tvg-name=""NUMBER ONE TÜRK DANCE02" logo=https://i.ibb.co/LR5v10B/nr1dance.jpg" group-title="MÜZİK",NUMBER ONE TÜRK DANCE
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e2aa89e721.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-name="NUMBER ONE Yedek" logo="https://i.ibb.co/bQHyST5/nr1tv.png",group-title="MÜZİK",NUMBER ONE
+#EXTINF:-1 tvg-name="NUMBER ONE Yedek" logo="https://i.ibb.co/bQHyST5/nr1tv.png" group-title="MÜZİK",NUMBER ONE
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8
 
 
-#EXTINF:-1 tvg-name="POWER TV "logo="https://i.ibb.co/xhfcTC7/powertv.png",group-title="MÜZİK",POWER TV
+#EXTINF:-1 tvg-name="POWER TV "logo="https://i.ibb.co/xhfcTC7/powertv.png" group-title="MÜZİK",POWER TV
 https://live.artidijitalmedya.com/artidijital_powertv/powertv/playlist.m3u8
 
-#EXTINF:-1 tvg-name="NUMBER ONE Backup" logo="https://i.ibb.co/bQHyST5/nr1tv.png",group-title="MÜZİK",NUMBER ONE (backup)
+#EXTINF:-1 tvg-name="NUMBER ONE Backup" logo="https://i.ibb.co/bQHyST5/nr1tv.png" group-title="MÜZİK",NUMBER ONE (backup)
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e17cd6360b_1/playlist.m3u8
 
-#EXTINF:-1 tvg-name="TRT Türk" logo="https://i.ibb.co/swtn1kV/trtturk.png",group-title="ULUSAL",TRT TÜRK
+#EXTINF:-1 tvg-name="TRT Türk" logo="https://i.ibb.co/swtn1kV/trtturk.png" group-title="ULUSAL",TRT TÜRK
 https://tv-trtturk.medya.trt.com.tr/master.m3u8
 
-#EXTINF:-1 tvg-name="KANAL 7 AVRUPA" logo="https://i.ibb.co/cDxKJy1/k7avr1.png",group-title="ULUSAL",KANAL 7 AVRUPA
+#EXTINF:-1 tvg-name="KANAL 7 AVRUPA" logo="https://i.ibb.co/cDxKJy1/k7avr1.png" group-title="ULUSAL",KANAL 7 AVRUPA
 https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
 
 #EXTINF:-1 tvg-name="TAGESSCHAU 24" logo="https://i.ibb.co/h8h2d5Q/tag24.png" group-title="DEUTSCH",TAGESSCHAU 24
@@ -304,6 +304,17 @@ https://amogonetworx-artflix-1-nl.samsung.wurl.tv/playlist.m3u8
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
 #EXTINF:-1 tvg-id="WorldofFreesports.de@SD" tvg-logo="https://i.imgur.com/lta5Mog.png" group-title="Outdoor Sports",World of Freesports (1080p)
 https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8
+
+
+
+
+
+
+
+
+
+
+
 
 
 
