@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz"
 #PLAYLIST:Checked by CODECS.COM M3U Checker
 
 #EXTINF:-1 tvg-name="TRT HABER" tvg-logo="https://i.ibb.co/Bt6frts/trthaber.png" group-title="HABER",TRT HABER
@@ -68,6 +68,14 @@ https://ensonhaber-live.ercdn.net/benguturk/benguturk.m3u8
 
 #EXTINF:-1 tvg-name="CNN Turk01" tvg-logo="https://i.ibb.co/bFsmkwJ/cnn-turk.png" group-title="HABER",CNN Turk01
 http://85.117.61.84/cnnturk/index.m3u8#all
+
+#EXTINF:-1 tvg-name="CNN Türk03" tvg-logo="https://i.ibb.co/bFsmkwJ/cnn-turk.png" group-title="HABER",CNN Türk03
+http://85.117.61.84/cnnturk/index.m3u8
+
+#EXTINF:-1 tvg-name="CNN Türk04" tvg-logo="https://i.ibb.co/bFsmkwJ/cnn-turk.png" group-title="HABER",CNN Türk04
+https://demiroren.daioncdn.net/cnnturk/cnnturk.m3u8?app=cnnturk_web&ce=3
+
+
 #EXTINF:-1 tvg-id="CNN.TÜRK.HD.tr" tvg-name="CNN Türk02" tvg-logo="https://i.ibb.co/bFsmkwJ/cnn-turk.png" group-title="HABER",CNN Türk 02
 https://helga.iptv2022.com/sh/cnn_turk/tracks-v4a1/mono.ts.m3u8?filter.tracks=a1v1v2v3v4&|User-Agent=okhttp/3.8.0/|Referer=https://turkcanli.tv/#all
 
@@ -108,6 +116,9 @@ https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv.m3u8
 
 #EXTINF:-1 tvg-id="ATVAvrupa.tr@SD" tvg-logo="https://i.tmgrup.com.tr/aav/site/v1/i/atv-avrupa-logo.png" group-title="ALTERNATIV",ATV Avrupa (576p) [Not 24/7]
 https://streamer2.nexgen.bz/ATV/index.m3u8
+#EXTINF:-1 tvg-id="ATVAvrupa02" tvg-logo="https://i.tmgrup.com.tr/aav/site/v1/i/atv-avrupa-logo.png" group-title="ALTERNATIV",ATV Avrupa02
+https://flask-api-hls-atvavrupahdtrkvz-live.onrender.com/hls_stream/master.m3u8
+
 #EXTINF:-1 tvg-id="StarTV.tr@SD" tvg-logo="https://i.imgur.com/9O3DHRB.png" group-title="ALTERNATIV",Star TV (720p)
 https://dogus.daioncdn.net/startv/startv_720p.m3u8?&sid=8l4w3lst4co5&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3
 
@@ -267,6 +278,14 @@ https://edge2.taksimbilisim.com/bodrumkenttv/bant1/playlist.m3u8#all
 
 #EXTINF:-1 tvg-name="BiKanal"group-title="YEREL",Bi Kanal
 https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8#all
+
+#EXTINF:-1,tvg-name="Egemax TV" group-title="YEREL", Egemax 01
+#EXTVLCOPT:http-referrer=https://egemaxtv.com/
+https://radyotelekomtv.com/player/m3u8/12851f53513eaaa25fb1c9cb6800ce67/playlist
+#EXTINF:-1,tvg-name="Egemax TV02" group-title="YEREL", Egemax 02
+https://radyotelekomtv.com/player/m3u8/12851f53513eaaa25fb1c9cb6800ce67/playlist
+
+
 
 #EXTINF:-1 tvg-name="Saban TV" group-title="SiNEMA",Saban TV
 https://stream41.radyotelekom.com.tr/stream/m3u8/a94fc44623d98b825183db41afd87634/a94fc44623d98b825183db41afd87634.m3u8
