@@ -1,6 +1,5 @@
+#EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz"
 
-
-#EXTM3U
 #EXTINF:-1 tvg-name="TRT HABER" tvg-logo="https://i.ibb.co/Bt6frts/trthaber.png" group-title="HABER",TRT HABER
 https://tv-trthaber.medya.trt.com.tr/master.m3u8
 
@@ -197,6 +196,9 @@ https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&amp;ce=3
 #EXTINF:-1 tvg-name="NOW TV" tvg-logo="https://i.ibb.co/0DpKtzT/nowtvturk.png" group-title="ULUSAL",NOW01
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
 
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfEMm0QIdHqIpOu_tJrw_EZx3ixFlaVmgUGdB_P8hyQQ&s=10" group-title="ULUSAL",TV 2020
+https://edge.kuzeykibrissmart.tv/tv2020/bant1/chunks.m3u8
+
 
 #EXTINF:-1 tvg-name="ATV 01" tvg-logo="https://i.ibb.co/n1SCYqN/atv.png" group-title="ULUSAL",ATV01
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
@@ -324,6 +326,9 @@ https://zemmedya.com/free/hls/zem/Sarmedya__s1.m3u8
 #EXTINF:-1 tvg-name="Göpsen TV" group-title="SiNEMA",Göpsen TV
 https://canli.gopsentv.com:3604/stream/play.m3u8
 
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFvZLrvn47GvrMPoF4O53z59dJ49HGcYguw8KtaCpomQ&s=10" group-title="SiNEMA,AKKON TV
+https://ip.akkontv.com:3205/stream/play.m3u8
+
 #EXTINF:-1 tvg-name="Tabii TV" group-title="SiNEMA",Tabii TV
 https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8
 
@@ -339,11 +344,17 @@ https://host.onlineradyotv.net:8081/cine5tv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="TVB" group-title="SiNEMA",TVB
 https://ip44.radyotelekomtv.com:3958/stream/play.m3u8
 
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFvZLrvn47GvrMPoF4O53z59dJ49HGcYguw8KtaCpomQ&s=10" group-title="SiNEMA",TVB
+https://ip44.radyotelekomtv.com:3958/stream/play.m3u8
+
 #EXTINF:-1 tvg-name="Rize Türk" group-title="SiNEMA",Rize Türk
 https://yayin.rizeturk.com:3777/hybrid/play.m3u8
 
 #EXTINF:-1 tvg-name="TV 42" tvg-logo="https://www.tv42.com.tr/logo.png" group-title="YEREL",TV 42
 https://canliyayin.tv42.com.tr/memfs/0c8c4bc7-550a-4239-8e3d-6f4d768391bb.m3u8
+
+#EXTINF:-1 tvg-name="hürtv" tvg-logo="https://www.hurtvradyo.com/wp-content/uploads/2024/09/HUR-TV-EKRAN-450x300-2.png" group-title="YEREL",HÜR
+https://live.euromediacenter.com/hurtv/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-name="Eurosport 1 Turkiye" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="SPORT",Eurosport 1 Turkiye
 https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F207886293750ec015d3e85#all
