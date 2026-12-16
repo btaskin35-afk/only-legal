@@ -1,0 +1,71 @@
+
+
+import urllib
+import json
+
+# Build request url
+api_url = 'https://www.googleapis.com/youtube/v3/search?key=%s&channelId=%s'\
+    '&type=video&part=snippet,id&order=date&maxResults=50'
+
+key = 'KEYKEYKEY'
+channelId = 'UCM9KEEuzacwVlkt9JfJad7g'
+
+request_url = (api_url % (key, channelId))
+print(request_url)
+
+https://www.googleapis.com/youtube/v3/search?key=KEYKEYKEY&channelId=UCM9KEEuzacwVlkt9JfJad7g&type=video&part=snippet,id&order=date&maxResults=50
+
+# Save json from youtube
+urllib.request.urlretrieve(request_url, "youtube.json")
+
+('youtube.json', <http.client.HTTPMessage at 0xafcef74c>)
+
+# Parse json
+with open('youtube.json', encoding='utf-8') as json_file:
+    data = json.load(json_file)
+
+data['items'][0]
+
+{'etag': '"m2yskBQFythfE4irbTIeOgYYfBU/sm2jcJhqRoeVad-Z6Y7cDPwINhM"',
+ 'id': {'kind': 'youtube#video', 'videoId': 'xcKPyEy5quE'},
+ 'kind': 'youtube#searchResult',
+ 'snippet': {'channelId': 'UCM9KEEuzacwVlkt9JfJad7g',
+  'channelTitle': 'Chill Nation',
+  'description': "Stream 'Krewella - Parachute' • http://open.spotify.com/album/2Ar8jEA2FlEofQbzLZAcXz Follow us on Spotify • http://bit.ly/allchillnation ♫ Support Chill Nation ...",
+  'liveBroadcastContent': 'none',
+  'publishedAt': '2017-06-08T12:00:05.000Z',
+  'thumbnails': {'default': {'height': 90,
+    'url': 'https://i.ytimg.com/vi/xcKPyEy5quE/default.jpg',
+    'width': 120},
+   'high': {'height': 360,
+    'url': 'https://i.ytimg.com/vi/xcKPyEy5quE/hqdefault.jpg',
+    'width': 480},
+   'medium': {'height': 180,
+    'url': 'https://i.ytimg.com/vi/xcKPyEy5quE/mqdefault.jpg',
+    'width': 320}},
+  'title': 'Krewella - Parachute'}}
+
+M3U item format: #EXTINF:{track len in seconds},{title} {url to track}
+
+# Compile playlist
+str_list = []
+str_list.append('#EXTM3U')
+for item in data['items']:
+    title = item['snippet']['title']
+    videoId = item['id']['videoId']
+    str_list.append('#EXTINF:0,%s' % (title))
+    str_list.append('http://www.youtube.com/watch?v=%s' % (videoId))
+
+print('\r\n'.join(str_list))
+
+#EXTM3U
+
+#EXTINF:0,Egemax TV
+https://www.youtube.com/results?search_query=egemax+tv+canl%C4%B1
+#EXTINF:0, Halk Televizyon
+https://www.youtube.com/watch?v=dRC2uxNn0MI
+
+# Save to file
+with open('youtube.m3u', 'w', encoding='utf-8') as playlist_file:
+    playlist_file.write('\r\n'.join(str_list))
+
