@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz"
+#EXTM3U x-tvg-url="https://tr-tv.merihfiliz.workers.dev/kick-epg.xml,https://tr-tv.merihfiliz.workers.dev/tv-epg.xml.gz"
 
 #EXTINF:-1 tvg-name="TRT HABER" tvg-logo="https://i.ibb.co/Bt6frts/trthaber.png" group-title="HABER",TRT HABER
 https://tv-trthaber.medya.trt.com.tr/master.m3u8
@@ -312,16 +312,10 @@ https://edge.taksimbilisim.com/birtv/bant1/playlist.m3u8
 #EXTINF:-1,tvg-name="Egemax TV" group-title="YEREL", Egemax 01
 #EXTVLCOPT:http-referrer=https://egemaxtv.com/
 https://radyotelekomtv.com/player/m3u8/12851f53513eaaa25fb1c9cb6800ce67/playlist
-#EXTINF:-1,tvg-name="Egemax TV02" group-title="YEREL", Egemax 02
-https://radyotelekomtv.com/player/m3u8/12851f53513eaaa25fb1c9cb6800ce67/playlist
-
-
 
 #EXTINF:-1 tvg-name="Saban TV" group-title="SiNEMA",Saban TV
 https://stream41.radyotelekom.com.tr/stream/m3u8/a94fc44623d98b825183db41afd87634/a94fc44623d98b825183db41afd87634.m3u8
 
-#EXTINF:-1 tvg-name="Denge Movies" group-title="SiNEMA",Denge Movies
-https://zemmedya.com/free/hls/zem/Sarmedya__s1.m3u8
 
 #EXTINF:-1 tvg-name="Göpsen TV" group-title="SiNEMA",Göpsen TV
 https://canli.gopsentv.com:3604/stream/play.m3u8
@@ -338,12 +332,6 @@ https://n2.burst.cdn.jetstre.am/session/450f4c594b612903b7d42d421fb93c21/sz/mceu
 #EXTINF:-1 tvg-name="Cine 1" group-title="SiNEMA",Sine1
 https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3_output_0.m3u8
 
-
-#EXTINF:-1 tvg-name="Halk Televizyonu" group-title="ALTERNATIV", Halk Televizyonu
-https://www.youtube.com/watch?v=dRC2uxNn0MI&type=m3u_plus&output=ts
-
-#EXTINF:-1 tvg-name="Egemax" group-title="ALTERNATIV", Egemax
-https://www.youtube.com/results?search_query=egemax+tv+canl%C4%B1&type=m3u_plus&output=ts
 
 #EXTINF:-1 tvg-name="Cine 5" group-title="SiNEMA",Sine 5
 https://host.onlineradyotv.net:8081/cine5tv/tracks-v1a1/mono.m3u8
