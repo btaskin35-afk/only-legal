@@ -1,4 +1,5 @@
-#EXTM3U 
+#EXTM3U x-tvg-url="https://tr-tv.merihfiliz.workers.dev/kick-epg.xml,https://tr-tv.merihfiliz.workers.dev/tv-epg.xml.gz"
+
 #EXTINF:-1 tvg-name="TRT HABER" tvg-logo="https://i.ibb.co/Bt6frts/trthaber.png" group-title="HABER",TRT HABER
 https://tv-trthaber.medya.trt.com.tr/master.m3u8
 
@@ -125,12 +126,6 @@ https://parsa-tv.ya267961.workers.dev/Euro-Star
 #EXTINF:-1 tvg-id="ext" tvg-name="TEVE2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/teve2-tr.png" group-title="ULUSAL",TEVE2
 https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/teve2/teve2_1080p.m3u8
 
-
-#EXTINF:-1 tvg-name="NOW TV SD" tvg-logo="https://i.ibb.co/0DpKtzT/nowtvturk.png" group-title="ULUSAL",NOW SD
-https://vavoo.alwaysdata.net/geiltom3u8.php?id=1619828782#.m3u8
-
-#EXTINF:-1 tvg-name="NOW TV Raw" tvg-logo="https://i.ibb.co/0DpKtzT/nowtvturk.png" group-title="ULUSAL",NOW Raw
-https://vavoo.alwaysdata.net/geiltom3u8.php?id=2769713183#.m3u
 
 
 #EXTINF:-1 tvg-name="SHOW TV" tvg-logo="https://i.ibb.co/BrGNZJ4/showtv.png" group-title="ULUSAL",SHOW TV
