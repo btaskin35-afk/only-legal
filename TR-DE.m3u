@@ -365,6 +365,41 @@ https://tv-trtspor1.medya.trt.com.tr/master.m3u8#all
 #EXTINF:-1 tvg-name="TRT Spor Yıldız" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/trt-spor-yildiz-tr.png" group-title="SPORT",TRT Spor Yıldız
 https://tv-trtspor2.medya.trt.com.tr/master.m3u8#all
 
+#EXTINF:-1 tvg-name="MAc01" group-title="SPORT",MacB01
+https://vavoo.alwaysdata.net/geiltom3u8.php?id=3840475653#.m3u8
+
+#EXTINF:-1 tvg-name="MAc02" group-title="SPORT",MacB02
+https://vavoo.alwaysdata.net/geiltom3u8.php?id=2233066433#.m3u8
+
+
+#EXTINF:-1 tvg-id="SinAile" group-title="SiNEMA",SinAile
+https://vavoo.alwaysdata.net/geiltom3u8.php?id=4245508443#.m3u8
+
+
+#EXTINF:-1 tvg-id="SinAks" group-title="SiNEMA",SinAktion
+https://vavoo.alwaysdata.net/geiltom3u8.php?id=1293127897#.m3u8
+
+#EXTINF:-1 tvg-id="BEINStar" group-title="SiNEMA",BEINSTAR
+https://vavoo.alwaysdata.net/geiltom3u8.php?id=2500913164#.m3u8
+
+
+
+#EXTINF:-1 tvg-id="Discover" group-title="SiNEMA",Discover
+https://vavoo.alwaysdata.net/geiltom3u8.php?id=3079995901#.m3u8
+
+
+#EXTINF:-1 tvg-id="KanalD_Vavo" group-title="SiNEMA",KANAL D FHD Vavo
+https://vavoo.alwaysdata.net/geiltom3u8.php?id=1781656098#.m3u8
+
+#EXTINF:-1 tvg-id="NatGeoYaban01" group-title="BELGESEL",VavoNAT GEO WILD (7)
+https://vavoo.alwaysdata.net/geiltom3u8.php?id=1999823186#.m3u8
+680ms
+632
+Offline
+#EXTINF:-1 tvg-id="NatGeo" group-title="SiNEMA",VavoNAT GEO WILD HD (1)
+https://vavoo.alwaysdata.net/geiltom3u8.php?id=1519237116#.m3u8
+
+
 
 #EXTINF:-1 tvg-name="Film Screen.tr" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/7d58e86c-d38e-4ef5-8ee0-fda0a7e65914.png" group-title="SiNEMA",Film Screen HD
 https://edge-e3.evrideo.tv/f2dcbecf-5af0-47db-a82e-032112050a23_1000027346_HLS/manifest.m3u8
