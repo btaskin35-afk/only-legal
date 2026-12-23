@@ -1,5 +1,4 @@
-#EXTM3U x-tvg-url="https://tr-tv.merihfiliz.workers.dev/kick-epg.xml,https://tr-tv.merihfiliz.workers.dev/tv-epg.xml.gz"
-
+#EXTM3U 
 #EXTINF:-1 tvg-name="TRT HABER" tvg-logo="https://i.ibb.co/Bt6frts/trthaber.png" group-title="HABER",TRT HABER
 https://tv-trthaber.medya.trt.com.tr/master.m3u8
 
@@ -104,7 +103,7 @@ https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
 
 #EXTINF:-1 tvg-name="Sozcu TV" tvg-logo="https://i.imgur.com/BxpdvsG.png" group-title="HABER",Sozcu TV
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8#all
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8
 
 #EXTINF:-1 tvg-name="TGRT HABER YEDEK" tvg-logo="https://i.ibb.co/vJJzR8G/tgrthab22.png" group-title="HABER",TGRT HABER (backup)
 https://canli.tgrthaber.com/tgrt.m3u8
@@ -125,6 +124,13 @@ https://parsa-tv.ya267961.workers.dev/Euro-Star
 
 #EXTINF:-1 tvg-id="ext" tvg-name="TEVE2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/teve2-tr.png" group-title="ULUSAL",TEVE2
 https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/teve2/teve2_1080p.m3u8
+
+
+#EXTINF:-1 tvg-name="NOW TV SD" tvg-logo="https://i.ibb.co/0DpKtzT/nowtvturk.png" group-title="ULUSAL",NOW SD
+https://vavoo.alwaysdata.net/geiltom3u8.php?id=1619828782#.m3u8
+
+#EXTINF:-1 tvg-name="NOW TV Raw" tvg-logo="https://i.ibb.co/0DpKtzT/nowtvturk.png" group-title="ULUSAL",NOW Raw
+https://vavoo.alwaysdata.net/geiltom3u8.php?id=2769713183#.m3u
 
 
 #EXTINF:-1 tvg-name="SHOW TV" tvg-logo="https://i.ibb.co/BrGNZJ4/showtv.png" group-title="ULUSAL",SHOW TV
@@ -268,7 +274,7 @@ https://edge1.socialsmart.tv/muglaturk/bant1/playlist.m3u8#all
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/CLJ5KRtF/World-Turk-Logosu-removebg-preview.png" group-title="YEREL",World Türk
 https://worldturktv.radyotelekom.com.tr:3971/live/worldturktvstreamlive.m3u8
 
-#EXTINF:-1 tvg-name="Muğla Türk TV" tvg-logo="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EMTT%3C/text%3E%3C/svg%3E" group-title="YEREL",Muğla Türk TV
+#EXTINF:-1 tvg-name="Muğla Türk TV"  group-title="YEREL",Muğla Türk TV
 https://edge1.socialsmart.tv/muglaturk/bant1/chunks.m3u8#all
 
 
@@ -364,40 +370,6 @@ https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
 https://tv-trtspor1.medya.trt.com.tr/master.m3u8#all
 #EXTINF:-1 tvg-name="TRT Spor Yıldız" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/trt-spor-yildiz-tr.png" group-title="SPORT",TRT Spor Yıldız
 https://tv-trtspor2.medya.trt.com.tr/master.m3u8#all
-
-#EXTINF:-1 tvg-name="MAc01" group-title="SPORT",MacB01
-https://vavoo.alwaysdata.net/geiltom3u8.php?id=3840475653#.m3u8
-
-#EXTINF:-1 tvg-name="MAc02" group-title="SPORT",MacB02
-https://vavoo.alwaysdata.net/geiltom3u8.php?id=2233066433#.m3u8
-
-
-#EXTINF:-1 tvg-id="SinAile" group-title="SiNEMA",SinAile
-https://vavoo.alwaysdata.net/geiltom3u8.php?id=4245508443#.m3u8
-
-
-#EXTINF:-1 tvg-id="SinAks" group-title="SiNEMA",SinAktion
-https://vavoo.alwaysdata.net/geiltom3u8.php?id=1293127897#.m3u8
-
-#EXTINF:-1 tvg-id="BEINStar" group-title="SiNEMA",BEINSTAR
-https://vavoo.alwaysdata.net/geiltom3u8.php?id=2500913164#.m3u8
-
-
-
-#EXTINF:-1 tvg-id="Discover" group-title="SiNEMA",Discover
-https://vavoo.alwaysdata.net/geiltom3u8.php?id=3079995901#.m3u8
-
-
-#EXTINF:-1 tvg-id="KanalD_Vavo" group-title="SiNEMA",KANAL D FHD Vavo
-https://vavoo.alwaysdata.net/geiltom3u8.php?id=1781656098#.m3u8
-
-#EXTINF:-1 tvg-id="NatGeoYaban01" group-title="BELGESEL",VavoNAT GEO WILD (7)
-https://vavoo.alwaysdata.net/geiltom3u8.php?id=1999823186#.m3u8
-680ms
-632
-Offline
-#EXTINF:-1 tvg-id="NatGeo" group-title="SiNEMA",VavoNAT GEO WILD HD (1)
-https://vavoo.alwaysdata.net/geiltom3u8.php?id=1519237116#.m3u8
 
 
 
@@ -542,8 +514,7 @@ https://frankentv.iptv-playoutcenter.de/frankentv/frankentv.stream_1/playlist.m3
 #EXTINF:-1 tvg-name="Whiplash II" group-title="DEUTSCH",Whiplash 02
 https://cdn.whiplash.cc/whiplash-2/index.m3u8
 
-#EXTINF:-1 tvg-name="DAG Nature (576p)" group-title="BELGESEL",DAG Natur
-https://tvsen6.aynaott.com/skynature/index.m3u8
+
 #EXTINF:-1 tvg-id="WatchitScream.us" tvg-logo="https://i.imgur.com/bz3Caum.png" group-title="SiNEMA",Watch it Scream
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2246
 
