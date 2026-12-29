@@ -586,26 +586,24 @@ https://46cfeb23c7f74853bba7a256655a3119.mediatailor.us-west-2.amazonaws.com/v1/
 #EXTINF:-1 tvg-id="WorldofFreesports.de@SD" tvg-logo="https://i.imgur.com/lta5Mog.png" group-title="Outdoor Sports",World of Freesports (1080p)
 https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8
 
+#EXTINF:0,NOW TV HD (1) group-title="DEUTSCH",now
+#EXTVLCOPT:network-caching=1000
+https://xbyte.lxi.be/vavo.php?ID=161305206
+
+#EXTINF:0,STAR HD SD (1) group-title="DEUTSCH",star
+#EXTVLCOPT:network-caching=1000
+https://xbyte.lxi.be/vavo.php?ID=3209892863.m3u
+
+#EXTINF:0,EURO D (7)
+#EXTVLCOPT:network-caching=1000
+https://xbyte.lxi.be/vavo.php?ID=2784530383
+
+#EXTINF:0,BEIN SPORTS 1 (720P) (1)
+#EXTVLCOPT:network-caching=1000
+https://xbyte.lxi.be/vavo.php?ID=3840475653
+
+#EXTINF:0,FIX CINEMA NETFLIX (1)
+#EXTVLCOPT:network-caching=1000
+https://xbyte.lxi.be/vavo.php?ID=3216985800
 
 
-#EXTINF:0,DISCOVERY CHANNEL (7) group-title="DEUTSCH",Disc01
-#EXTVLCOPT:network-caching=1000
-https://xbyte.lxi.be/vavo.php?ID=3079995901.m3u
-
-#EXTINF:0,DISCOVERY ID (1) group-title="DEUTSCH", disID
-#EXTVLCOPT:network-caching=1000
-https://xbyte.lxi.be/vavo.php?ID=2095404060.m3u
-
-#EXTINF:0,DISCOVERY SCIENCE (6) group-title="DEUTSCH",DisSCi
-#EXTVLCOPT:network-caching=1000
-https://xbyte.lxi.be/vavo.php?ID=1013220447.m3u
-#EXTINF:0,DISCOVERY SCIENCE (7) group-title="DEUTSCH",DisSCI02
-#EXTVLCOPT:network-caching=1000
-https://xbyte.lxi.be/vavo.php?ID=3698852323.m3u
-#EXTINF:0,DISCOVERY WORLD (6) group-title="DEUTSCH",DiscWorld
-#EXTVLCOPT:network-caching=1000
-https://xbyte.lxi.be/vavo.php?ID=3624002307.m3u
-
-#EXTINF:0,HISTORY CHANNEL (7) group-title="DEUTSCH",History
-#EXTVLCOPT:network-caching=1000
-https://xbyte.lxi.be/vavo.php?ID=2415331568.m3u
