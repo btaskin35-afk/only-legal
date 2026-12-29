@@ -586,19 +586,19 @@ https://46cfeb23c7f74853bba7a256655a3119.mediatailor.us-west-2.amazonaws.com/v1/
 #EXTINF:-1 tvg-id="WorldofFreesports.de@SD" tvg-logo="https://i.imgur.com/lta5Mog.png" group-title="Outdoor Sports",World of Freesports (1080p)
 https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8
 
-#EXTINF:0,NOW TV HD (1) group-title="DEUTSCH",now
+#EXTINF:-1 tvg-name="NOW TV HD (1)" group-title="DEUTSCH",now
 #EXTVLCOPT:network-caching=1000
 https://xbyte.lxi.be/vavo.php?ID=161305206
 
-#EXTINF:0,STAR HD SD (1) group-title="DEUTSCH",star
+#EXTINF:-1 tvg-name="STAR HD SD" group-title="DEUTSCH",star
 #EXTVLCOPT:network-caching=1000
 https://xbyte.lxi.be/vavo.php?ID=3209892863.m3u
 
-#EXTINF:0,EURO D (7)
+#EXTINF:0 tvg-name="EuroD" group-title="DEUTSCH",EURO D (7)
 #EXTVLCOPT:network-caching=1000
-https://xbyte.lxi.be/vavo.php?ID=2784530383
+https://xbyte.lxi.be/vavo.php?ID=2784530383.m3u8
 
-#EXTINF:0,BEIN SPORTS 1 (720P) (1)
+#EXTINF:-1 tvg-name="Spports01" group-title="DEUTSCH",BEIN SPORTS 1 
 #EXTVLCOPT:network-caching=1000
 https://xbyte.lxi.be/vavo.php?ID=3840475653
 
