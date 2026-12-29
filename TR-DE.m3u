@@ -386,8 +386,6 @@ https://tv-trtspor1.medya.trt.com.tr/master.m3u8#all
 #EXTINF:-1 tvg-name="TRT Spor Yıldız" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/trt-spor-yildiz-tr.png" group-title="SPORT",TRT Spor Yıldız
 https://tv-trtspor2.medya.trt.com.tr/master.m3u8#all
 
-
-
 #EXTINF:-1 tvg-name="Film Screen.tr" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/7d58e86c-d38e-4ef5-8ee0-fda0a7e65914.png" group-title="SiNEMA",Film Screen HD
 https://edge-e3.evrideo.tv/f2dcbecf-5af0-47db-a82e-032112050a23_1000027346_HLS/manifest.m3u8
 
@@ -407,9 +405,6 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
 https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
 #EXTINF:-1 tvg-id="Roku FIGHT " group-title="SPORT", ROKU FIGHT 
 https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8
-
-#EXTINF:-1 tvg-name="Moviesmart Türk HD" tvg-logo="https://dsmart-static-v2.ercdn.net//resize-width/400//content/e/ZI/13863/Thumbnail.png?v=636987856299906443" group-title="SiNEMA" ,Moviesmart Türk HD
-https://ds.ayakkabiparti.lol/mvturk/index.m3u8#all
 
 #EXTINF:-1 tvg-id="SDMSinema.tr" tvg-logo="https://e7.pngegg.com/pngimages/879/420/png-clipart-film-video-production-television-graphy-cine-miscellaneous-label-thumbnail.png" group-title="SiNEMA",SDM Sinema
 https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
@@ -586,24 +581,6 @@ https://46cfeb23c7f74853bba7a256655a3119.mediatailor.us-west-2.amazonaws.com/v1/
 #EXTINF:-1 tvg-id="WorldofFreesports.de@SD" tvg-logo="https://i.imgur.com/lta5Mog.png" group-title="Outdoor Sports",World of Freesports (1080p)
 https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-name="NOW TV HD (1)" group-title="DEUTSCH",now
-#EXTVLCOPT:network-caching=1000
-https://xbyte.lxi.be/vavo.php?ID=161305206
 
-#EXTINF:-1 tvg-name="STAR HD SD" group-title="DEUTSCH",star
-#EXTVLCOPT:network-caching=1000
-https://xbyte.lxi.be/vavo.php?ID=3209892863.m3u
-
-#EXTINF:0 tvg-name="EuroD" group-title="DEUTSCH",EURO D (7)
-#EXTVLCOPT:network-caching=1000
-https://xbyte.lxi.be/vavo.php?ID=2784530383.m3u8
-
-#EXTINF:-1 tvg-name="Spports01" group-title="DEUTSCH",BEIN SPORTS 1 
-#EXTVLCOPT:network-caching=1000
-https://xbyte.lxi.be/vavo.php?ID=3840475653
-
-#EXTINF:0,FIX CINEMA NETFLIX (1)
-#EXTVLCOPT:network-caching=1000
-https://xbyte.lxi.be/vavo.php?ID=3216985800
 
 
