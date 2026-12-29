@@ -8,8 +8,8 @@ https://xbyte.lxi.be/vavo.php?ID=4273153967
 
 #EXTINF:-1 tvg-name="HABER GLOBAL" tvg-logo="https://i.ibb.co/k58p7P2/hglobal.png" group-title="HABER",HABER GLOBAL
 https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/k58p7P2/hglobal.png" group-title="HABER",HABER GLOBAL HD (2) 
-https://xbyte.lxi.be/vavo.php?ID=4069774068.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/k58p7P2/hglobal.png" group-title="HABER",HABER GLOBAL HDohnem3 (2) 
+https://xbyte.lxi.be/vavo.php?ID=4069774068
 
 #EXTINF:-1 tvg-name="TGRT HABER" tvg-logo="https://i.ibb.co/vJJzR8G/tgrthab22.png" group-title="HABER",TGRT HABER
 https://tgrthaber-live.daioncdn.net/tgrthaber/tgrthaber.m3u8
@@ -31,9 +31,11 @@ https://xbyte.lxi.be/vavo.php?ID=21298907.m3u8
 https://ensonhaber-live.ercdn.net/tv100/tv100.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/bLpTdYZ/tv100.png" group-title="HABER",TV100 02
 https://xbyte.lxi.be/vavo.php?ID=1685299472
-#EXTINF:-1 tvg-logo="https://i.ibb.co/bLpTdYZ/tv100.png" group-title="HABER",TV 100 (7)
-https://xbyte.lxi.be/vavo.php?ID=163520723
-#EXTINF:-1 tvg-logo="https://i.ibb.co/bLpTdYZ/tv100.png" group-title="HABER",TV 100 HD 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/bLpTdYZ/tv100.png" group-title="HABER",TVmit 100 (7)
+#EXTVLCOPT:network-caching=1000
+https://xbyte.lxi.be/vavo.php?ID=163520723.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co/bLpTdYZ/tv100.png" group-title="HABER",TVohne 100 HD 
+#EXTVLCOPT:network-caching=1000
 https://xbyte.lxi.be/vavo.php?ID=504009173
 
 #EXTINF:-1 tvg-id="NTV.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/NTV_%28Turkey%29_logo.svg/960px-NTV_%28Turkey%29_logo.svg.png" group-title="HABER",NTV
@@ -93,11 +95,11 @@ https://xbyte.lxi.be/vavo.php?ID=605929821
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/HyVUwFC.png" group-title="ULUSAL",ATV (7)
-https://xbyte.lxi.be/vavo.php?ID=1255594337
+https://xbyte.lxi.be/vavo.php?ID=1255594337.m3u
 #EXTINF:-1 tvg-logo="https://i.imgur.com/HyVUwFC.png" group-title="ULUSAL",ATV RAW
-https://xbyte.lxi.be/vavo.php?ID=962169494
+https://xbyte.lxi.be/vavo.php?ID=962169494.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/HyVUwFC.png" group-title="ULUSAL",ATV HD 
-https://xbyte.lxi.be/vavo.php?ID=1332310706
+https://xbyte.lxi.be/vavo.php?ID=1332310706.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/HyVUwFC.png" group-title="ULUSAL",ATV AVRUPA (6)
 https://xbyte.lxi.be/vavo.php?ID=319591035
